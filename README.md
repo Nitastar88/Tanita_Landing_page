@@ -1,2 +1,2 @@
 # Tanita_Landing_page
-My IT Portofolio
+My IT Portfolio
